@@ -1,0 +1,20 @@
+Table,Field,Description
+fact_sales,Order_ID,Unique order identifier
+fact_sales,Order_Date,Parsed order date used for analytics
+fact_sales,Order_Date_Raw,Original order date text kept for audit
+fact_sales,Ship_Date,Date order was shipped
+fact_sales,Sales,Revenue amount
+fact_sales,Profit,Profit amount
+fact_sales,Discount,Discount rate applied to the line item
+fact_sales,Quantity,"Units sold, coerced to number"
+fact_sales,Ship_Days,Days between order and ship date
+dim_date,Date,Calendar date
+dim_date,Year,Calendar year
+dim_date,Quarter,Calendar quarter
+dim_date,Month,Month short name
+dim_date,Year_Month,Year and month key
+dim_region,Region,Sales region
+dim_region,State,State within region
+dim_product,Category,Product category
+dim_product,Sub_Category,Product sub-category
+dim_product,Product_Name,Individual product name
